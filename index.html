@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Poland Regional High School</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Fancybox CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4/dist/fancybox.css"
+    />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="fixed-top">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+          <a class="navbar-brand fw-bold" href="#">
+            <img
+              src="images/images.png"
+              alt="Logo"
+              width="40px"
+              height="40px"
+            />
+            Poland Regional High School</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">
+                  Home
+                </a>
+              </li>
+              <li class="nav-item">
+                <!-- (id="card") -->
+                <a class="nav-link fw-bold" href="#card">About us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fw-bold" href="#statics">Statics</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fw-bold" href="#map">Map</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fw-bold" href="#gallery">Gallery</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main part of the page (with indentation so that the menu does not overlap) -->
+    <main style="margin-top: 56px">
+      <!-- Carousel -->
+      <div
+        id="carouselExampleDark"
+        class="carousel carousel-dark slide"
+        data-bs-ride="carousel"
+        data-bs-interval="5000"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleDark"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleDark"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleDark"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleDark"
+            data-bs-slide-to="3"
+            aria-label="Slide 4"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="images/gorsel.jpg"
+              class="d-block w-100"
+              alt="img1"
+              style="height: 600px; object-fit: cover"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="images/school.jpg"
+              class="d-block w-100"
+              alt="img2"
+              style="height: 600px; object-fit: cover"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="images/school2.jpg"
+              class="d-block w-100"
+              alt="img3"
+              style="height: 600px; object-fit: cover"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="images/images9.jpg"
+              class="d-block w-100"
+              alt="img4"
+              style="height: 600px; object-fit: cover"
+            />
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleDark"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleDark"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <!-- Statistics(I brought here for this template) -->
+      <div class="container my-5" id="Statics">
+        <div class="row bg-light rounded py-5">
+          <div class="col text-center">
+            <h2 class="text-primary">800+</h2>
+            <p class="fw-semibold">STUDENTS</p>
+          </div>
+          <div class="col text-center">
+            <h2 class="text-primary">50+</h2>
+            <p class="fw-semibold">TEACHERS</p>
+          </div>
+          <div class="col text-center">
+            <h2 class="text-primary">25+</h2>
+            <p class="fw-semibold">PROGRAMS</p>
+          </div>
+          <div class="col text-center">
+            <h2 class="text-primary">30+</h2>
+            <p class="fw-semibold">YEARS</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- About us Block -->
+      <div class="container my-5" id="card">
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-lg-6">
+            <div class="card shadow">
+              <img
+                src="images/images7.jpg"
+                class="card-img-top img-fluid"
+                alt="..."
+              />
+              <div class="card-body">
+                <h1 class="card-title text-primary fw-bold">About Us</h1>
+                <p class="card-text">
+                  Poland Regional High School was established by the Maine State
+                  Legislature in 1993 and is the largest statewide education
+                  nonprofit in Maine. PRHS partners with Maine's public middle
+                  and high schools, community colleges, and our university
+                  system to help students achieve their goals.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="container my-5" id="map">
+        <div class="row">
+          <div class="col-12">
+            <div class="rounded-3 overflow-hidden" style="height: 500px">
+              <iframe
+                width="100%"
+                height="100%"
+                style="border: 0"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2866.633245748403!2d-70.41600913943459!3d44.070281349619215!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cb2437cb692d2f5%3A0x6e7416a826bf8ded!2sPoland%20Regional%20High%20School!5e0!3m2!1sen!2spl!4v1755040939921!5m2!1sen!2spl"
+                width="600"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gallery -->
+      <div class="container my-5" id="gallery">
+        <h2 class="mb-4 text-center text-primary fw-bold">GALLERY</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+          <div class="col">
+            <a data-fancybox="gallery" href="images/images4.jpg">
+              <img
+                src="images/images4.jpg"
+                alt="Gallery Image 1"
+                class="img-fluid rounded"
+                style="height: 290px; object-fit: cover"
+              />
+            </a>
+          </div>
+          <div class="col">
+            <a data-fancybox="gallery" href="images/images5.jpg">
+              <img
+                src="images/images5.jpg"
+                alt="Gallery Image 2"
+                class="img-fluid rounded"
+                style="height: 290px; object-fit: cover"
+              />
+            </a>
+          </div>
+          <div class="col">
+            <a data-fancybox="gallery" href="images/school.jpg">
+              <img
+                src="images/school.jpg"
+                alt="Gallery Image 3"
+                class="img-fluid rounded"
+                style="height: 290px; object-fit: cover"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="container my-5">
+        <h1 class="text-center text-primary fw-bold">CONTACT</h1>
+        <p class="text-center text-primary mb-4">PLEASE REACH US ON</p>
+
+        <div class="row gy-4">
+          <div class="col-sm-6 col-lg-4">
+            <div class="p-3 shadow rounded">
+              <h5 class="fw-semibold">ADDRESS</h5>
+              <p class="mb-0">1457 Maine St, Poland, ME 04274, USA</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4">
+            <div class="p-3 shadow rounded">
+              <h5 class="fw-semibold">PHONE</h5>
+              <p class="mb-0">+1 207-998-5400</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4">
+            <div class="p-3 shadow rounded">
+              <h5 class="fw-semibold">EMAIL</h5>
+              <p class="mb-0">JMG@jmg.org</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container mb-5">
+        <form>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="contactName" class="form-label">Name</label>
+              <input
+                type="text"
+                class="form-control"
+                id="contactName"
+                placeholder="Enter your name"
+              />
+            </div>
+            <div class="col-md-6">
+              <label for="contactEmail" class="form-label">Email</label>
+              <input
+                type="email"
+                class="form-control"
+                id="contactEmail"
+                placeholder="Enter your email"
+              />
+            </div>
+            <div class="col-12">
+              <label for="contactMessage" class="form-label"
+                >How can we help?</label
+              >
+              <textarea
+                class="form-control"
+                id="contactMessage"
+                rows="4"
+                placeholder="Describe your issue or question"
+              ></textarea>
+            </div>
+            <div class="col-12">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="checkbox"
+                  value=""
+                  id="termsCheck"
+                />
+                <label class="form-check-label" for="termsCheck">
+                  I agree to the <a href="#">Terms & Conditions</a>
+                </label>
+              </div>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary">
+                Send a request
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <!-- Footer with Subscription Form -->
+      <div class="container text-center py-5" style="background-color: #0d6efd">
+        <h2 class="fw-bold text-white">Poland Regional High School</h2>
+        <p class="text-white">Please subscribe</p>
+        <div class="row justify-content-center">
+          <div class="col-md-6 col-lg-4">
+            <div class="input-group">
+              <span class="input-group-text">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-envelope-fill"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M.05 3.555A2 2 0 0 1 2 2h12a2 
+                       2 0 0 1 1.95 1.555L8 8.414.05 
+                       3.555zM0 4.697v7.104l5.803-3.557L0 
+                       4.697zm6.761 3.912 1.239.76 1.239-.76 
+                       5.761 3.53A2 2 0 0 1 14 
+                       14H2a2 2 0 0 1-1.999-1.769l5.76-3.622zM16 
+                       4.697l-5.803 3.547L16 
+                       11.801V4.697z"
+                  />
+                </svg>
+              </span>
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Enter your email"
+              />
+              <button class="btn btn-dark">Subscribe</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-light py-3 mt-5 text-center">
+      <div class="container">
+        <img
+          src="images/logo.png"
+          alt="GLP Logo"
+          width="30px"
+          height="30px"
+          class="mb-2"
+        />
+        <p class="mb-0" style="font-size: 0.9rem; color: #555">
+          Website Created by GLP Software House
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Fancybox JS (gallery) -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4/dist/fancybox.umd.js"></script>
+    <script>
+      Fancybox.bind('[data-fancybox="gallery"]', {});
+    </script>
+  </body>
+</html>
